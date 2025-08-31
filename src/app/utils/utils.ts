@@ -10,10 +10,28 @@ export function cn(...inputs: ClassValue[]) {
 export const getPrice = (baseCost: number, level: number) =>
     baseCost * Math.pow(1.15, level)
 
-export const getGoldPerSecond = (upgrade: Upgrade) => {
-    const exponentialGrowth = 2 ** Math.floor(upgrade.level / 100)
+const EXPONENTAl_LEVEL_AMOUNT = 25
 
-    return upgrade.rate * upgrade.level * exponentialGrowth
+export const getGoldPerSecond = (upgrade: Upgrade) => {
+    if ('rate' in upgrade) {
+        const exponentialGrowth =
+            2 ** Math.floor(upgrade.level / EXPONENTAl_LEVEL_AMOUNT)
+
+        return upgrade.rate * upgrade.level * exponentialGrowth
+    } else {
+        return 0
+    }
+}
+
+export const getGoldPerClick = (upgrade: Upgrade) => {
+    if ('clickPower' in upgrade) {
+        const exponentialGrowth =
+            2 ** Math.floor(upgrade.level / EXPONENTAl_LEVEL_AMOUNT)
+
+        return upgrade.clickPower * upgrade.level * exponentialGrowth
+    } else {
+        return 0
+    }
 }
 
 export const formatNumber = (num: number) => {

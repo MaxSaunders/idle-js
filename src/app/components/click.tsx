@@ -1,6 +1,6 @@
 import { Dispatch, SetStateAction } from 'react'
 
-import { cn } from '../utils/utils'
+import { cn, formatNumber } from '../utils/utils'
 
 type ClickSectionProps = {
     clickPower: number
@@ -21,7 +21,9 @@ const ClickSection = ({ clickPower, setGold }: ClickSectionProps) => {
             </button>
             <div className="flex flex-row gap-1 text-2xl">
                 <span>Click Power:</span>
-                <span className="text-purple-500 font-bold">{clickPower}</span>
+                <span className="text-purple-500 font-bold">
+                    {formatNumber(clickPower)}
+                </span>
             </div>
         </div>
     )

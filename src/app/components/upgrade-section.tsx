@@ -17,7 +17,7 @@ const UpgradeSection = ({
     setUpgradeLevels
 }: UpgradeSectionProps) => {
     return (
-        <div className="w-1/2 flex flex-col gap-4 border border-slate-600 rounded-lg p-4 bg-blue-100 text-black max-h-fit h-fit">
+        <div className="w-full flex flex-col gap-4 border border-slate-600 rounded-lg p-4 bg-blue-100 text-black max-h-fit h-fit">
             <div>
                 <span className="text-xl font-bold">Magical Upgrades</span>
             </div>

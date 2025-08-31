@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-    title: 'Not Adventure Capitalist',
+    title: 'Capitalist Adventurer',
     description: 'A simple idle game'
 }
 
